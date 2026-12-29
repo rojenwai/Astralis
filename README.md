@@ -65,4 +65,4 @@ stale-on-error fallbacks — no API keys required.
 
 Astralis was created, designed and built by [Rojen Wairokpam](https://github.com/rojenwai).
 
-Released under the [MIT License](LICENSE).
+Released under the [Apache License 2.0](LICENSE). If you share or build on it, keep the [LICENSE](LICENSE) and [NOTICE](NOTICE) files, which credit the original author.
