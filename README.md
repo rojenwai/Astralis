@@ -1,5 +1,7 @@
 # ASTRALIS - Listening to the Universe
 
+**Created by [Rojen Wairokpam](https://github.com/rojenwai)**
+
 A living digital artwork. Real astronomical events — neutrinos, gamma-ray bursts,
 gravitational waves, solar weather — are continuously translated into light, motion
 and generative music. Not a dashboard: a museum installation in the browser.
@@ -58,3 +60,9 @@ Open `http://localhost:3000/?debug` and use keys **1** (neutrino), **2** (GRB),
 Next.js · React Three Fiber · custom GLSL · Tone.js · Framer Motion · zustand · idb-keyval.
 API routes proxy + normalize the observatory feeds server-side with caching and
 stale-on-error fallbacks — no API keys required.
+
+## Credits
+
+Astralis was created, designed and built by [Rojen Wairokpam](https://github.com/rojenwai).
+
+Released under the [MIT License](LICENSE).
