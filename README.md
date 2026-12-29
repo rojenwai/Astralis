@@ -6,6 +6,19 @@ and generative music. Not a dashboard: a museum installation in the browser.
 
 Every visual event and every piano note originates from a real observation.
 
+<p align="center">
+  <img src="images/title.jpg" width="100%" alt="The Astralis title screen: the name in white over a dark starfield" />
+</p>
+
+## Screenshots
+
+Captured from the running app, replaying real recorded events. The dots along the bottom are the timeline.
+
+| Gamma-ray burst | Neutrino |
+|:---:|:---:|
+| <img src="images/gamma-ray-burst.jpg" alt="A glowing white core with a golden ring expanding around it" /> | <img src="images/neutrino.jpg" alt="A thin streak of white light crossing the sky above a violet nebula" /> |
+| **Gravitational wave** | **Event details on hover** |
+| <img src="images/gravitational-wave.jpg" alt="A pale ring rippling outward through space, with a neutrino trail crossing it" /> | <img src="images/event-details.jpg" alt="A glass panel showing a gamma-ray burst's time, position error, source and constellation" /> |
 
 ## The voices
 
