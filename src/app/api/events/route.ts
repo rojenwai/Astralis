@@ -29,7 +29,7 @@ async function fromSource(name: string, fn: () => Promise<CosmicEvent[]>): Promi
 
 export async function GET() {
   if (merged && Date.now() - merged.fetchedAt < TTL_MS) {
-    return NextResponse.json(merged);
+    return respond(merged);
   }
 
   const [fermi, swift, icecube, gw] = await Promise.all([
@@ -55,7 +55,16 @@ export async function GET() {
     events: [...grbs, ...neutrinos, ...waves].sort(byTimeDesc),
     fetchedAt: now,
   };
-  return NextResponse.json(merged);
+  return respond(merged);
+}
+
+/** Let the CDN answer most visitors, so the observatories see little traffic. Never cache an empty sky. */
+function respond(payload: EventsPayload) {
+  return NextResponse.json(payload, {
+    headers: payload.events.length
+      ? { "Cache-Control": "public, s-maxage=180, stale-while-revalidate=86400" }
+      : { "Cache-Control": "no-store" },
+  });
 }
 
 function byTimeDesc(a: CosmicEvent, b: CosmicEvent) {

@@ -47,6 +47,16 @@ export default function App() {
       <AnimatePresence>{phase === "enter" && <EnterOverlay key="enter" />}</AnimatePresence>
       <AnimatePresence>{phase === "title" && <TitleSequence key="title" />}</AnimatePresence>
       {phase === "live" && <Timeline />}
+      {phase === "live" && (
+        <a
+          className="source-link"
+          href="https://github.com/rojenwai/Astralis"
+          target="_blank"
+          rel="noreferrer"
+        >
+          star on github
+        </a>
+      )}
       <EventPanel />
     </>
   );

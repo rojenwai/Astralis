@@ -8,9 +8,15 @@ and generative music. Not a dashboard: a museum installation in the browser.
 
 Every visual event and every piano note originates from a real observation.
 
+### [▶ Open the live artwork](https://astralis-universe.vercel.app) — nothing to install, sound on
+
+[![Live demo](https://img.shields.io/badge/live_demo-open-38bdf8)](https://astralis-universe.vercel.app) [![CI](https://github.com/rojenwai/Astralis/actions/workflows/ci.yml/badge.svg)](https://github.com/rojenwai/Astralis/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-Apache_2.0-blue)](LICENSE)
+
 <p align="center">
-  <img src="images/demo.gif" width="100%" alt="Astralis in motion: the title fades in, a gamma-ray burst blooms, a neutrino streaks past, and a gravitational wave ripples outward" />
+  <a href="https://astralis-universe.vercel.app"><img src="images/demo.gif" width="100%" alt="Astralis in motion: the title fades in, a gamma-ray burst blooms, a neutrino streaks past, and a gravitational wave ripples outward" /></a>
 </p>
+
+If Astralis moved you, a star helps other people find it.
 
 ## Screenshots
 
@@ -39,6 +45,8 @@ your installation is unique.
 ## Run
 
 ```bash
+git clone https://github.com/rojenwai/Astralis.git
+cd Astralis
 npm install
 npm run dev        # http://localhost:3000
 ```
@@ -60,6 +68,16 @@ Open `http://localhost:3000/?debug` and use keys **1** (neutrino), **2** (GRB),
 Next.js · React Three Fiber · custom GLSL · Tone.js · Framer Motion · zustand · idb-keyval.
 API routes proxy + normalize the observatory feeds server-side with caching and
 stale-on-error fallbacks — no API keys required.
+
+## Contributing
+
+New phenomena, visuals and fixes are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) or a
+[good first issue](https://github.com/rojenwai/Astralis/labels/good%20first%20issue).
+
+## More from the same author
+
+- [SimuLab](https://github.com/rojenwai/SimuLab): write a few rules and watch a world run in your browser
+- [CompanyOS](https://github.com/rojenwai/CompanyOS): an open-source operating system for AI-native companies
 
 ## Credits
 
