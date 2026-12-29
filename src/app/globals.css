@@ -148,6 +148,26 @@ body {
   text-align: right;
 }
 
+/* ─── source link ──────────────────────────────────────── */
+
+.source-link {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  z-index: 20;
+  font-size: 0.68rem;
+  font-weight: 300;
+  letter-spacing: 0.16em;
+  color: rgba(210, 220, 245, 0.55);
+  text-decoration: none;
+  transition: color 0.4s ease;
+}
+
+.source-link:hover,
+.source-link:focus-visible {
+  color: rgba(240, 244, 255, 0.95);
+}
+
 /* ─── timeline ─────────────────────────────────────────── */
 
 .timeline {
