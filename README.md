@@ -7,7 +7,7 @@ and generative music. Not a dashboard: a museum installation in the browser.
 Every visual event and every piano note originates from a real observation.
 
 <p align="center">
-  <img src="images/title.jpg" width="100%" alt="The Astralis title screen: the name in white over a dark starfield" />
+  <img src="images/demo.gif" width="100%" alt="Astralis in motion: the title fades in, a gamma-ray burst blooms, a neutrino streaks past, and a gravitational wave ripples outward" />
 </p>
 
 ## Screenshots
