@@ -50,7 +50,7 @@ export default function App() {
       {phase === "live" && (
         <a
           className="source-link"
-          href="https://github.com/rojenwai/Astralis"
+          href="https://github.com/rojenwai/astralis-universe"
           target="_blank"
           rel="noreferrer"
         >

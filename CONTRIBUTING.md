@@ -7,8 +7,8 @@ Thanks for helping. Small pull requests are the easiest to review and the quicke
 You need Node 20 or newer.
 
 ```bash
-git clone https://github.com/rojenwai/Astralis.git
-cd Astralis
+git clone https://github.com/rojenwai/astralis-universe.git
+cd astralis-universe
 npm install
 npm run dev        # http://localhost:3000
 ```
